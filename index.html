@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pudra Nail Atelier | Protez Tırnak &amp; Güzellik Stüdyosu</title>
+  <meta name="description" content="Pudra Nail Atelier: protez tırnak (jel / akrilik), kalıcı oje, nail art, manikür-pedikür ve kirpik-kaş hizmetleri. WhatsApp üzerinden kolay randevu.">
+  <meta name="theme-color" content="#f6e7e1">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ DEMO BİLGİ BANDI ============
+       Bu bant, sitenin tanıtım taslağı olduğunu belirtir.
+       Gerçek yayında bu bloğu silin. -->
+  <div class="demo-bar" id="demoBar">
+    <p><strong>Tanıtım taslağıdır.</strong> Bu sitedeki isim, adres, fiyat ve görseller temsilidir; site işletmenize özel bilgi ve fotoğraflarla doldurulacaktır.</p>
+    <button class="demo-bar__close" id="demoClose" aria-label="Bildirimi kapat">&times;</button>
+  </div>
+
+  <!-- ============ KAMPANYA BANDI (İSTEĞE BAĞLI EKLENTİ) ============
+       İşletme kampanya duyurmak isterse aşağıdaki yorum işaretlerini kaldırın.
+  <div class="promo-bar">
+    <p>✨ Aralık'a özel: Protez tırnak + kalıcı oje paketinde %15 indirim! <a href="#randevu">Hemen randevu al</a></p>
+  </div>
+  -->
+
+  <!-- ============ ÜST MENÜ ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#anasayfa" class="logo" aria-label="Pudra Nail Atelier ana sayfa">
+        <svg viewBox="0 0 260 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e8b4a6"/><stop offset="1" stop-color="#b9786a"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="29" fill="none" stroke="url(#lg)" stroke-width="1.5"/>
+          <path d="M32 13c7 0 11 7 11 17v16c0 3-2 5-5 5H26c-3 0-5-2-5-5V30c0-10 4-17 11-17z" fill="url(#lg)" opacity=".9"/>
+          <path d="M27 22c1.5-3 3.5-4.5 6-5" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".75"/>
+          <text x="74" y="33" class="logo__name">Pudra</text>
+          <text x="75" y="52" class="logo__sub">NAIL ATELIER</text>
+        </svg>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Ana menü">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#bakim">Bakım İpuçları</a>
+        <a href="#sss">SSS</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="#randevu" class="btn btn--small">Randevu Al</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="anasayfa">
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="eyebrow hero__anim" style="--d:0">Kadıköy · Protez Tırnak Stüdyosu</span>
+          <h1 class="hero__anim" style="--d:1">Ellerinize <em>zarif</em> bir dokunuş.</h1>
+          <p class="hero__anim" style="--d:2">Jel ve akrilik protez tırnaktan kalıcı ojeye, nail art'tan kirpik-kaş bakımına kadar; hijyenik, özenli ve uzun ömürlü uygulamalar.</p>
+          <div class="hero__cta hero__anim" style="--d:3">
+            <a href="#randevu" class="btn">WhatsApp ile Randevu</a>
+            <a href="#hizmetler" class="btn btn--ghost">Hizmetleri Gör</a>
+          </div>
+          <ul class="hero__stats hero__anim" style="--d:4">
+            <li><strong data-count="8">0</strong><span>yıllık deneyim</span></li>
+            <li><strong data-count="2500" data-suffix="+">0</strong><span>mutlu müşteri</span></li>
+            <li><strong data-count="4.9" data-decimal="1">0</strong><span>ortalama puan</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual hero__anim" style="--d:2">
+          <div class="hero__img hero__img--main">
+            <img src="https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&fit=crop&w=900&q=80" alt="Açık pembe protez tırnaklar">
+          </div>
+          <div class="hero__img hero__img--small">
+            <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=80" alt="Salonda tırnak uygulaması">
+          </div>
+          <div class="hero__badge">
+            <span class="hero__badge-icon">✦</span>
+            <div><strong>3–4 hafta</strong><small>kalıcılık garantisi</small></div>
+          </div>
+        </div>
+      </div>
+      <a href="#hizmetler" class="hero__scroll" aria-label="Aşağı kaydır"><span></span></a>
+    </section>
+
+    <!-- ============ ÖZELLİKLER ŞERİDİ ============ -->
+    <section class="features">
+      <div class="container features__grid">
+        <div class="feature reveal"><span class="feature__icon">🧴</span><div><h3>Steril Ekipman</h3><p>Her müşteri için sterilize edilmiş alet ve tek kullanımlık törpü.</p></div></div>
+        <div class="feature reveal" style="--rd:1"><span class="feature__icon">💎</span><div><h3>Premium Ürünler</h3><p>Tırnak sağlığını koruyan, sertifikalı jel ve akrilik sistemler.</p></div></div>
+        <div class="feature reveal" style="--rd:2"><span class="feature__icon">⏱️</span><div><h3>Randevulu Çalışma</h3><p>Beklemeden, size ayrılmış saatte rahat bir deneyim.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ============ HİZMETLER ============ -->
+    <section class="section services" id="hizmetler">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Hizmetlerimiz</span>
+          <h2>Size özel bakım menüsü</h2>
+          <p>Fiyatlar tırnak uzunluğu, şekil ve tasarım detayına göre değişir. Kesin fiyat için WhatsApp'tan bize yazabilirsiniz.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=80" alt="Protez tırnak uygulaması"></div>
+            <div class="service-card__body">
+              <span class="tag">En çok tercih edilen</span>
+              <h3>Protez Tırnak</h3>
+              <p>Doğal görünümlü, dayanıklı ve şekli size özel tırnaklar.</p>
+              <ul class="price-list">
+                <li><span>Jel protez (ilk uygulama)</span><b>1.500 – 2.500 ₺</b></li>
+                <li><span>Akrilik protez (ilk uygulama)</span><b>1.800 – 2.800 ₺</b></li>
+                <li><span>Dolgu / bakım</span><b>1.000 – 1.600 ₺</b></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--rd:1">
+            <div class="service-card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1612887390768-fb02affea7a6?auto=format&fit=crop&w=700&q=80" alt="Pembe kalıcı oje"></div>
+            <div class="service-card__body">
+              <h3>Kalıcı Oje</h3>
+              <p>3 haftaya kadar parlaklığını koruyan, çizilmeyen renkler.</p>
+              <ul class="price-list">
+                <li><span>El kalıcı oje</span><b>600 – 900 ₺</b></li>
+                <li><span>Ayak kalıcı oje</span><b>650 – 950 ₺</b></li>
+                <li><span>French / ombre</span><b>800 – 1.100 ₺</b></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--rd:2">
+            <div class="service-card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1754799670312-8e7da8e40ad7?auto=format&fit=crop&w=700&q=80" alt="Nail art tasarımı"></div>
+            <div class="service-card__body">
+              <h3>Nail Art</h3>
+              <p>Minimal çizgilerden taşlı tasarımlara, hayalinizdeki detaylar.</p>
+              <ul class="price-list">
+                <li><span>Parmak başı tasarım</span><b>75 – 200 ₺</b></li>
+                <li><span>Tam set tasarım</span><b>400 – 900 ₺</b></li>
+                <li><span>Taş / folyo / krom</span><b>150 – 500 ₺</b></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1775500835259-d3b3f6d6e2f2?auto=format&fit=crop&w=700&q=80" alt="Manikür pedikür aletleri"></div>
+            <div class="service-card__body">
+              <h3>Manikür &amp; Pedikür</h3>
+              <p>Kütikül bakımı, şekillendirme ve nemlendirme ile bakımlı eller ve ayaklar.</p>
+              <ul class="price-list">
+                <li><span>Klasik manikür</span><b>450 – 700 ₺</b></li>
+                <li><span>Spa pedikür</span><b>600 – 950 ₺</b></li>
+                <li><span>Manikür + pedikür paketi</span><b>950 – 1.500 ₺</b></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--rd:1">
+            <div class="service-card__img"><img loading="lazy" src="https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?auto=format&fit=crop&w=700&q=80" alt="Kirpik uygulaması"></div>
+            <div class="service-card__body">
+              <h3>Kirpik &amp; Kaş</h3>
+              <p>Bakışlarınızı belirginleştiren lifting, ipek kirpik ve laminasyon.</p>
+              <ul class="price-list">
+                <li><span>Kirpik lifting</span><b>900 – 1.400 ₺</b></li>
+                <li><span>İpek kirpik</span><b>1.500 – 2.500 ₺</b></li>
+                <li><span>Kaş laminasyon + şekil</span><b>700 – 1.100 ₺</b></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card service-card--cta reveal" style="--rd:2">
+            <div class="service-card__body">
+              <span class="service-card__cta-icon">✦</span>
+              <h3>Hangisi size uygun?</h3>
+              <p>Tırnak yapınıza ve yaşam tarzınıza en uygun uygulamayı birlikte seçelim. Ücretsiz ön danışmanlık için bize yazın.</p>
+              <a href="#randevu" class="btn btn--light">Randevu Oluştur</a>
+            </div>
+          </article>
+        </div>
+        <p class="note-small">* Fiyatlar temsilidir ve işletme bilgileriyle güncellenecektir.</p>
+      </div>
+    </section>
+
+    <!-- ============ GALERİ ============ -->
+    <section class="section gallery" id="galeri">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Galeri</span>
+          <h2>Son çalışmalarımızdan</h2>
+          <p>Büyütmek için görsellere dokunun.</p>
+        </div>
+        <div class="gallery__grid">
+          <figure class="g-item g-item--tall reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=800&q=80" alt="Pembe manikür"><figcaption>Pudra pembe jel</figcaption></figure>
+          <figure class="g-item reveal" style="--rd:1"><img loading="lazy" src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=80" alt="Simli lila tırnaklar"><figcaption>Lila &amp; gümüş sim</figcaption></figure>
+          <figure class="g-item reveal" style="--rd:2"><img loading="lazy" src="https://images.unsplash.com/photo-1772322586754-34c9e6f5be6f?auto=format&fit=crop&w=800&q=80" alt="Simli french manikür"><figcaption>Simli french</figcaption></figure>
+          <figure class="g-item g-item--wide reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1770210257340-dc2b0f44642a?auto=format&fit=crop&w=1000&q=80" alt="Altın badem tırnaklar"><figcaption>Altın krom badem</figcaption></figure>
+          <figure class="g-item reveal" style="--rd:1"><img loading="lazy" src="https://images.unsplash.com/photo-1736434518489-0eb84070017f?auto=format&fit=crop&w=800&q=80" alt="Çiçek tutan manikürlü el"><figcaption>Nude minimal</figcaption></figure>
+          <figure class="g-item g-item--tall reveal" style="--rd:2"><img loading="lazy" src="https://images.unsplash.com/photo-1772322586785-3a34772cbc61?auto=format&fit=crop&w=800&q=80" alt="Mermer desenli tırnaklar"><figcaption>Mermer uçlar</figcaption></figure>
+          <figure class="g-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Kaplumbağa desenli tırnaklar"><figcaption>Tortoise nail art</figcaption></figure>
+          <figure class="g-item reveal" style="--rd:1"><img loading="lazy" src="https://images.unsplash.com/photo-1777287216954-2b4b22bb6bf2?auto=format&fit=crop&w=800&q=80" alt="Taşlı stiletto tırnaklar"><figcaption>Taşlı stiletto</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ YORUMLAR ============ -->
+    <section class="section testimonials" id="yorumlar">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Müşteri Yorumları</span>
+          <h2>Bizi bir de onlardan dinleyin</h2>
+        </div>
+
+        <div class="slider reveal" id="slider">
+          <div class="slider__track" id="sliderTrack">
+            <blockquote class="quote">
+              <div class="quote__stars">★★★★★</div>
+              <p>“Protez tırnaklarım 4 hafta boyunca tek bir kalkma olmadan durdu. Hem çok doğal hem de çok şık, herkes nerede yaptırdığımı soruyor.”</p>
+              <footer><span class="avatar">E</span><div><strong>Elif K.</strong><small>Jel protez tırnak</small></div></footer>
+            </blockquote>
+            <blockquote class="quote">
+              <div class="quote__stars">★★★★★</div>
+              <p>“Salon tertemiz, aletlerin sterilize edildiğini gözümle gördüm. Randevu saatinde hemen başlandı, hiç beklemedim.”</p>
+              <footer><span class="avatar">S</span><div><strong>Selin A.</strong><small>Kalıcı oje + manikür</small></div></footer>
+            </blockquote>
+            <blockquote class="quote">
+              <div class="quote__stars">★★★★★</div>
+              <p>“Pinterest'ten gösterdiğim nail art tasarımını birebir, hatta daha güzel yaptılar. Detaylara gösterilen özen harika.”</p>
+              <footer><span class="avatar">D</span><div><strong>Derya Y.</strong><small>Nail art</small></div></footer>
+            </blockquote>
+            <blockquote class="quote">
+              <div class="quote__stars">★★★★★</div>
+              <p>“Kirpik lifting sonrası sabahları maskara sürmeye gerek kalmadı. WhatsApp'tan randevu almak da çok pratik.”</p>
+              <footer><span class="avatar">M</span><div><strong>Merve T.</strong><small>Kirpik lifting</small></div></footer>
+            </blockquote>
+          </div>
+          <div class="slider__controls">
+            <button class="slider__btn" id="prevBtn" aria-label="Önceki yorum">‹</button>
+            <div class="slider__dots" id="sliderDots"></div>
+            <button class="slider__btn" id="nextBtn" aria-label="Sonraki yorum">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BAKIM İPUÇLARI ============ -->
+    <section class="section tips" id="bakim">
+      <div class="container tips__inner">
+        <div class="tips__visual reveal">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1619607146034-5a05296c8f9a?auto=format&fit=crop&w=900&q=80" alt="Oje şişeleri rafı">
+        </div>
+        <div class="tips__content">
+          <div class="section__head section__head--left reveal">
+            <span class="eyebrow">Bakım İpuçları</span>
+            <h2>Tırnaklarınız daha uzun süre kusursuz kalsın</h2>
+          </div>
+          <ol class="tips__list">
+            <li class="reveal"><span>01</span><div><h3>İlk 24 saat sıcak sudan kaçının</h3><p>Uygulama sonrası sauna, hamam ve çok sıcak duş kalıcılığı azaltabilir.</p></div></li>
+            <li class="reveal" style="--rd:1"><span>02</span><div><h3>Eldiven kullanın</h3><p>Bulaşık ve temizlik yaparken kimyasallar tırnak yüzeyini matlaştırabilir.</p></div></li>
+            <li class="reveal" style="--rd:2"><span>03</span><div><h3>Kütikül yağını ihmal etmeyin</h3><p>Günde bir kez kütikül yağı tırnak etlerini nemli ve sağlıklı tutar.</p></div></li>
+            <li class="reveal" style="--rd:3"><span>04</span><div><h3>Tırnaklarınızı alet gibi kullanmayın</h3><p>Kutu açmak veya etiket kazımak protezde kırılma ve kalkmaya yol açar.</p></div></li>
+            <li class="reveal" style="--rd:4"><span>05</span><div><h3>Dolguyu 3–4 haftada bir yaptırın</h3><p>Zamanında yapılan bakım hem görünümü korur hem de doğal tırnağı yıpratmaz.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SSS ============ -->
+    <section class="section faq" id="sss">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <span class="eyebrow">Sık Sorulan Sorular</span>
+          <h2>Merak edilenler</h2>
+        </div>
+        <div class="accordion">
+          <details class="acc-item reveal" open>
+            <summary>Protez tırnak doğal tırnağa zarar verir mi?</summary>
+            <div class="acc-item__body"><p>Doğru teknik ve kaliteli ürünlerle yapılan uygulamalar doğal tırnağa zarar vermez. Zarar genellikle tırnağın evde koparılmasından kaynaklanır; çıkarma işlemini mutlaka salonda yaptırmanızı öneririz.</p></div>
+          </details>
+          <details class="acc-item reveal">
+            <summary>Jel ile akrilik arasındaki fark nedir?</summary>
+            <div class="acc-item__body"><p>Jel daha esnek ve doğal görünümlüdür, kokusuzdur. Akrilik ise daha sert ve dayanıklıdır; uzun ve iddialı formlar için idealdir. Size en uygun olanı birlikte seçiyoruz.</p></div>
+          </details>
+          <details class="acc-item reveal">
+            <summary>Uygulama ne kadar sürer?</summary>
+            <div class="acc-item__body"><p>İlk protez uygulaması ortalama 1,5–2,5 saat, kalıcı oje 45–60 dakika, dolgu ise yaklaşık 1–1,5 saat sürer. Nail art detaylarına göre süre uzayabilir.</p></div>
+          </details>
+          <details class="acc-item reveal">
+            <summary>Ne sıklıkla dolgu yaptırmalıyım?</summary>
+            <div class="acc-item__body"><p>Tırnak uzama hızınıza bağlı olarak 3–4 haftada bir dolgu yaptırmanızı öneririz.</p></div>
+          </details>
+          <details class="acc-item reveal">
+            <summary>Randevumu nasıl iptal edebilir veya değiştirebilirim?</summary>
+            <div class="acc-item__body"><p>WhatsApp hattımızdan en az 24 saat önce yazmanız yeterli. Size en uygun yeni saati hemen ayarlarız.</p></div>
+          </details>
+          <details class="acc-item reveal">
+            <summary>Hangi ödeme yöntemlerini kabul ediyorsunuz?</summary>
+            <div class="acc-item__body"><p>Nakit, kredi kartı ve banka kartı ile ödeme yapabilirsiniz.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RANDEVU ============ -->
+    <section class="section booking" id="randevu">
+      <div class="container booking__inner">
+        <div class="booking__info reveal">
+          <span class="eyebrow">Randevu</span>
+          <h2>Birkaç adımda randevunuzu oluşturun</h2>
+          <p>Formu doldurun, “WhatsApp ile Gönder” butonuna basın. Mesajınız hazır şekilde WhatsApp'ta açılır; tek yapmanız gereken göndermek.</p>
+          <ul class="booking__steps">
+            <li><span>1</span>Bilgilerinizi ve hizmeti seçin</li>
+            <li><span>2</span>Tarih ve saat belirleyin</li>
+            <li><span>3</span>Hazır mesajı kullanın veya kendiniz yazın</li>
+            <li><span>4</span>WhatsApp'ta gönderin, onayınızı alın</li>
+          </ul>
+          <div class="booking__wa">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+            <div><small>WhatsApp hattımız</small><strong>0539 368 89 54</strong></div>
+          </div>
+        </div>
+
+        <form class="booking__form reveal" id="bookingForm" novalidate style="--rd:1">
+          <div class="field">
+            <label for="fName">Adınız Soyadınız</label>
+            <input type="text" id="fName" name="name" placeholder="Örn. Ayşe Yılmaz" autocomplete="name" required>
+            <small class="field__error">Lütfen adınızı yazın.</small>
+          </div>
+
+          <div class="field">
+            <label for="fService">Hizmet</label>
+            <select id="fService" name="service" required>
+              <option value="" disabled selected>Hizmet seçin</option>
+              <optgroup label="Protez Tırnak">
+                <option>Jel protez tırnak</option>
+                <option>Akrilik protez tırnak</option>
+                <option>Protez tırnak dolgu / bakım</option>
+              </optgroup>
+              <optgroup label="Kalıcı Oje">
+                <option>El kalıcı oje</option>
+                <option>Ayak kalıcı oje</option>
+                <option>French / ombre</option>
+              </optgroup>
+              <optgroup label="Nail Art">
+                <option>Nail art tasarım</option>
+              </optgroup>
+              <optgroup label="Manikür &amp; Pedikür">
+                <option>Klasik manikür</option>
+                <option>Spa pedikür</option>
+                <option>Manikür + pedikür paketi</option>
+              </optgroup>
+              <optgroup label="Kirpik &amp; Kaş">
+                <option>Kirpik lifting</option>
+                <option>İpek kirpik</option>
+                <option>Kaş laminasyon + şekil</option>
+              </optgroup>
+            </select>
+            <small class="field__error">Lütfen bir hizmet seçin.</small>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="fDate">Tarih</label>
+              <input type="date" id="fDate" name="date" required>
+              <small class="field__error">Lütfen geçerli bir tarih seçin.</small>
+            </div>
+            <div class="field">
+              <label for="fTime">Saat</label>
+              <select id="fTime" name="time" required>
+                <option value="" disabled selected>Saat seçin</option>
+              </select>
+              <small class="field__error">Lütfen saat seçin.</small>
+            </div>
+          </div>
+
+          <fieldset class="field msg-choice">
+            <legend>Mesaj</legend>
+            <div class="segmented">
+              <input type="radio" name="msgMode" id="mPreset" value="preset" checked>
+              <label for="mPreset">Hazır mesaj</label>
+              <input type="radio" name="msgMode" id="mCustom" value="custom">
+              <label for="mCustom">Kendim yazmak istiyorum</label>
+              <span class="segmented__pill"></span>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="fMessage" id="msgLabel">Gönderilecek mesaj (önizleme)</label>
+            <textarea id="fMessage" name="message" rows="6" readonly></textarea>
+            <small class="field__hint" id="msgHint">Mesaj, seçtiğiniz bilgilere göre otomatik doldurulur.</small>
+            <small class="field__error">Lütfen mesajınızı yazın.</small>
+          </div>
+
+          <button type="submit" class="btn btn--wa btn--block">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6 15.5c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+            WhatsApp ile Gönder
+          </button>
+          <p class="form-note">Butona bastığınızda WhatsApp açılır. Mesaj siz göndermeden iletilmez.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ İLETİŞİM & HARİTA ============ -->
+    <section class="section contact" id="iletisim">
+      <div class="container contact__inner">
+        <div class="contact__info reveal">
+          <span class="eyebrow">İletişim</span>
+          <h2>Bizi ziyaret edin</h2>
+          <ul class="contact__list">
+            <li><span class="ci">📍</span><div><small>Adres</small><p>Caferağa Mah. Moda Cad. No: 128/2<br>Kadıköy / İstanbul</p></div></li>
+            <li><span class="ci">🕘</span><div><small>Çalışma Saatleri</small><p>Pazartesi – Cumartesi: 10:00 – 20:00<br>Pazar: Kapalı</p></div></li>
+            <li><span class="ci">💬</span><div><small>WhatsApp</small><p><a href="https://wa.me/905393688954" target="_blank" rel="noopener">0539 368 89 54</a></p></div></li>
+          </ul>
+          <div class="socials">
+            <a href="https://wa.me/905393688954" target="_blank" rel="noopener" class="social" aria-label="WhatsApp">
+              <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6 15.5c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+            </a>
+            <!-- Instagram: işletmenin hesabı eklenince href'i güncelleyip "is-disabled" sınıfını kaldırın -->
+            <a href="#" class="social is-disabled" aria-label="Instagram (yakında)" title="Instagram hesabı yakında eklenecek">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.8a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact__map reveal" style="--rd:1">
+          <iframe title="Pudra Nail Atelier konumu" src="https://www.google.com/maps?q=Moda+Caddesi+Kad%C4%B1k%C3%B6y+%C4%B0stanbul&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Pudra <small>NAIL ATELIER</small></span>
+        <p>Protez tırnak, kalıcı oje, nail art, manikür-pedikür ve kirpik-kaş stüdyosu.</p>
+      </div>
+      <nav class="footer__links" aria-label="Alt menü">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#sss">SSS</a>
+        <a href="#randevu">Randevu</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> Pudra Nail Atelier. Tüm hakları saklıdır.</p>
+      <p class="footer__demo">Bu site tanıtım amaçlı bir örnektir. İşletme adı, adres, fiyatlar, yorumlar ve fotoğraflar temsilidir; işletme sahibinin gerçek bilgi ve fotoğraflarıyla güncellenecektir.</p>
+    </div>
+  </footer>
+
+  <!-- Galeri büyütme penceresi -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Kapat">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Önceki">‹</button>
+    <img id="lbImg" alt="">
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Sonraki">›</button>
+    <p class="lightbox__cap" id="lbCap"></p>
+  </div>
+
+  <!-- Bildirim -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
